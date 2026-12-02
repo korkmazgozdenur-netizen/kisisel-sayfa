@@ -1,6 +1,5 @@
+import { becerileriGetir, iyiBecerileriSec } from "./veri.js";
 import { kartEkle, temizle } from "./ekran.js";
-import { kartEkle } from "./ekran.js";
-
 const buton = document.querySelector("#ekle-btn");
 const liste = document.querySelector(".beceriler");
 const input = document.querySelector("#beceri-input");
