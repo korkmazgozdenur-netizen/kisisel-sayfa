@@ -3,3 +3,6 @@ export function kartEkle(liste, metin) {
     li.textContent = metin;
     liste.appendChild(li);
 }
+export function temizle(liste) {
+    liste.innerHTML = "";
+}

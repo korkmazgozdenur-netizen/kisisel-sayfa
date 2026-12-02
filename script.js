@@ -1,4 +1,4 @@
-import { becerileriGetir, iyiBecerileriSec } from "./veri.js";
+import { kartEkle, temizle } from "./ekran.js";
 import { kartEkle } from "./ekran.js";
 
 const buton = document.querySelector("#ekle-btn");
@@ -14,6 +14,11 @@ buton.addEventListener("click", function () {
 
     kartEkle(liste, metin);
     input.value = "";
+});
+const temizleButon = document.querySelector("#temizle-btn");
+
+temizleButon.addEventListener("click", function () {
+    temizle(liste);
 });
 
 async function baslat() {
